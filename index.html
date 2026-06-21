@@ -1,0 +1,310 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Thank God ❤️ Favor</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family:'Poppins',sans-serif;
+    scroll-behavior:smooth;
+}
+
+body{
+    background:linear-gradient(135deg,#ffd6e7,#ffffff);
+    color:#444;
+}
+
+/* NAVBAR */
+nav{
+    position:fixed;
+    top:0;
+    width:100%;
+    display:flex;
+    justify-content:space-between;
+    align-items:center;
+    padding:20px 8%;
+    background:rgba(255,255,255,.15);
+    backdrop-filter:blur(15px);
+    z-index:1000;
+}
+
+.logo{
+    color:#d63384;
+    font-size:28px;
+    font-weight:700;
+}
+
+nav ul{
+    display:flex;
+    list-style:none;
+    gap:25px;
+}
+
+nav ul li a{
+    text-decoration:none;
+    color:#444;
+    font-weight:500;
+}
+
+nav ul li a:hover{
+    color:#d63384;
+}
+
+/* HERO */
+.hero{
+    min-height:100vh;
+    display:flex;
+    justify-content:center;
+    align-items:center;
+    padding:120px 8%;
+}
+
+.hero-content{
+    background:rgba(255,255,255,.25);
+    backdrop-filter:blur(20px);
+    border-radius:30px;
+    padding:50px;
+    max-width:850px;
+    text-align:center;
+    box-shadow:0 10px 30px rgba(0,0,0,.1);
+}
+
+.hero h1{
+    font-size:60px;
+    color:#d63384;
+}
+
+.hero h2{
+    color:#666;
+    margin:15px 0;
+}
+
+.hero p{
+    line-height:1.8;
+    margin-top:20px;
+}
+
+button{
+    margin-top:30px;
+    padding:15px 35px;
+    border:none;
+    background:#d63384;
+    color:white;
+    border-radius:50px;
+    cursor:pointer;
+    font-size:17px;
+    transition:.4s;
+}
+
+button:hover{
+    transform:translateY(-5px);
+}
+
+/* SECTION */
+.section{
+    padding:90px 8%;
+}
+
+.title{
+    text-align:center;
+    margin-bottom:50px;
+}
+
+.title h2{
+    color:#d63384;
+    font-size:40px;
+}
+
+.cards{
+    display:grid;
+    grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+    gap:30px;
+}
+
+.card{
+    background:rgba(255,255,255,.35);
+    backdrop-filter:blur(15px);
+    padding:35px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+    transition:.4s;
+}
+
+.card:hover{
+    transform:translateY(-10px);
+}
+
+.card h3{
+    color:#d63384;
+    margin-bottom:15px;
+}
+
+.quote{
+    background:white;
+    padding:40px;
+    border-radius:30px;
+    text-align:center;
+    box-shadow:0 10px 20px rgba(0,0,0,.08);
+}
+
+#quote{
+    font-size:22px;
+    color:#666;
+    margin-top:20px;
+}
+
+footer{
+    text-align:center;
+    padding:30px;
+    background:white;
+    color:#666;
+}
+
+/* RESPONSIVE */
+@media(max-width:768px){
+
+.hero h1{
+    font-size:42px;
+}
+
+nav{
+    flex-direction:column;
+    gap:15px;
+}
+
+nav ul{
+    gap:15px;
+}
+
+.hero-content{
+    padding:35px;
+}
+
+}
+</style>
+</head>
+<body>
+
+<nav>
+<div class="logo">Thank God ❤️ Favor</div>
+
+<ul>
+<li><a href="#">Home</a></li>
+<li><a href="#about">About</a></li>
+<li><a href="#quotes">Quotes</a></li>
+</ul>
+</nav>
+
+<section class="hero">
+<div class="hero-content">
+
+<h1>Thank God ❤️ Favor</h1>
+
+<h2>Our Beautiful Love Story</h2>
+
+<p>
+Love becomes beautiful when two hearts understand each other.
+Together, Thank God and Favor create memories filled with happiness,
+care, trust and endless love. Every chapter of our journey is special.
+</p>
+
+<button onclick="loveMessage()">
+Click For Love Message ❤️
+</button>
+
+</div>
+</section>
+
+<section class="section" id="about">
+
+<div class="title">
+<h2>About Us 💖</h2>
+</div>
+
+<div class="cards">
+
+<div class="card">
+<h3>❤️ Love</h3>
+<p>
+Love grows stronger when two people support and appreciate each other.
+</p>
+</div>
+
+<div class="card">
+<h3>🤝 Trust</h3>
+<p>
+Trust and honesty make every relationship beautiful and lasting.
+</p>
+</div>
+
+<div class="card">
+<h3>🌸 Memories</h3>
+<p>
+Every smile and every moment together becomes a beautiful memory.
+</p>
+</div>
+
+</div>
+
+</section>
+
+<section class="section" id="quotes">
+
+<div class="title">
+<h2>Love Quotes 💕</h2>
+</div>
+
+<div class="quote">
+<h3>Our Quote</h3>
+
+<p id="quote">
+"Together is my favorite place to be ❤️"
+</p>
+
+</div>
+
+</section>
+
+<footer>
+Made with ❤️ by Thank God for Favor
+</footer>
+
+<script>
+
+function loveMessage(){
+alert(
+"Dear Favor ❤️\n\nThank you for being part of my life.\nEvery smile, every memory and every moment with you means so much to me.\n\nForever Yours,\nThank God ❤️"
+);
+}
+
+const quotes = [
+"Together is my favorite place to be ❤️",
+"Every love story is beautiful, ours is my favorite 💖",
+"Real love grows stronger every day 🌸",
+"Thank God ❤️ Favor forever 💍"
+];
+
+let i = 0;
+
+setInterval(() => {
+i++;
+if(i >= quotes.length){
+i = 0;
+}
+
+document.getElementById("quote").innerHTML = quotes[i];
+
+},3000);
+
+</script>
+
+</body>
+</html>
